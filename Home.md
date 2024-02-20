@@ -8,3 +8,5 @@ analytics methods. The results from this project could be used to improve unders
 **Tools:** R, Python, Microsoft Excel
 
 **Achievement:** First Place, 2023 Analytics and Information Systems Data Science Competition by the Kansas Data Science Consortium
+
+<iframe title="[OFFICIAL] Insurance Comparison Dashboard" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9" frameborder="0" allowFullScreen="true"></iframe>
