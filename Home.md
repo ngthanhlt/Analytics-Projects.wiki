@@ -9,4 +9,9 @@ analytics methods. The results from this project could be used to improve unders
 
 **Achievement:** First Place, 2023 Analytics and Information Systems Data Science Competition by the Kansas Data Science Consortium
 
+# Insurance
+
 **Project:** [Click here to view project.](https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9)
+
+# Traffic
+**Project:** [Click here to view project.](https://lookerstudio.google.com/reporting/92de4dc6-0795-4090-aa1f-6280f3d65124)
