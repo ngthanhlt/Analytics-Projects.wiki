@@ -4,11 +4,15 @@
 
 **Tools:** Microsoft Power BI, Microsoft Excel
 
+***
+
 ### Building Traffic Dashboard
 
 **Project:** [Click here to view project.](https://lookerstudio.google.com/reporting/92de4dc6-0795-4090-aa1f-6280f3d65124)
 
 **Tools:** Looker Studio (Google Data Studio), Google Sheets
+
+***
 
 ### Aquifer Level Predictions at Water Technology Farm
 
@@ -20,5 +24,3 @@ analytics methods. The results from this project could be used to improve unders
 **Tools:** R, Python, Microsoft Excel
 
 **Achievement:** First Place, 2023 Analytics and Information Systems Data Science Competition by the Kansas Data Science Consortium
-
-
