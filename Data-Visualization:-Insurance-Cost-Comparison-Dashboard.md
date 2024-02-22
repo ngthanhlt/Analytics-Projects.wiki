@@ -1,4 +1,4 @@
-**Project Name:** Insurance Cost Comparison Dashboard
+**Project Title:** Insurance Cost Comparison Dashboard
 
 **Deliverable:** [Click here to view project.](https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9)
 
