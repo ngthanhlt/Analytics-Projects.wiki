@@ -1,8 +1,9 @@
 # Table of Contents
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+## [Home][home]
+## Data Visualization
+* [Insurance Cost Comparison Dashboard][insurancecost]
+* [Building Traffic Monitor][buildingtraffic]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/ngthanhlt/Analytics-Projects/wiki
+[insurancecost]: https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Visualization:-Insurance-Cost-Comparison-Dashboard
+[buildingtraffic]: https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Visualization:-Building-Traffic-Monitor
