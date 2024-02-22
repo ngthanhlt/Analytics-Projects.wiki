@@ -18,3 +18,7 @@
 * Data visualization: Looker Studio (formerly Google Data Studio)
 
 **Project at a Glance:**
+
+<img width="1053" alt="Building Traffic Monitor - Master" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/c99e551f-fd8f-4dc3-bb75-eed74eacb730">
+
+<img width="1053" alt="Building Traffic Monitor - Filtered" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/c0563117-a9ce-4ab7-b81b-304820561041">
