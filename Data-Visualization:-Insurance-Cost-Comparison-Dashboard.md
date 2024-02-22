@@ -1,6 +1,6 @@
 **Project Title:** Insurance Cost Comparison Dashboard
 
-**Deliverable:** [Click here to view project.](https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9)
+**Deliverable:** [Click here to view.](https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9)
 
 **Description:** Ludwig Human Resources Inc. (LHR) is a payroll and human capital management consulting firm based in the United States. LHR quickly takes advantage of the booming market for quality labor after the COVID-19 pandemic and successfully runs seven divisions across the West Coast. To maintain a balanced growth across the region, LHR's risk management team is tasked with monitoring each division's spending on insurance over time.
 
