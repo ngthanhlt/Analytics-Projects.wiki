@@ -1,5 +1,8 @@
 # Table of Contents
-## [Home][home]
+
+## Home
+* [Home][home]
+
 ## Data Visualization
 * [Insurance Cost Comparison Dashboard][insurancecost]
 * [Building Traffic Monitor][buildingtraffic]
