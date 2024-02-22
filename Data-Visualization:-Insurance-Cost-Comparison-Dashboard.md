@@ -18,5 +18,4 @@
 * Data visualization: Microsoft Power BI, Microsoft Fabric
 
 **Project at a Glance:**
-![Insurance Cost Comparison Dashboard - Master](https://drive.google.com/uc?export=view&id=12swlpJ3g1BWUoPcPBrF58AjyJkj5SlV2)
-![Insurance Cost Comparison Dashboard - Vehicle](https://drive.google.com/uc?export=view&id=19_KGRvLsOL8_9ht0CprBUNLhctAz8jip)
+<img width="1122" alt="Insurance Cost Comparison Dashboard - Master" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/dd1a3212-a367-4a49-8674-c97f552c2d18">
