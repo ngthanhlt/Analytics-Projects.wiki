@@ -19,6 +19,6 @@
 
 **Project at a Glance:**
 
-<img width="1122" alt="Insurance Cost Comparison Dashboard - Master" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/dd1a3212-a367-4a49-8674-c97f552c2d18">
+<img width="750" alt="Insurance Cost Comparison Dashboard - Master" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/dd1a3212-a367-4a49-8674-c97f552c2d18">
 
-<img width="1125" alt="Insurance Cost Comparison Dashboard - Vehicle" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/da7bc261-45ba-47dd-a8db-fe23ee59f93b">
+<img width="750" alt="Insurance Cost Comparison Dashboard - Vehicle" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/da7bc261-45ba-47dd-a8db-fe23ee59f93b">
