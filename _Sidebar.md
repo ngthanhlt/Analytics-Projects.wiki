@@ -10,7 +10,7 @@
 ### Data Science
 * [Aquifer Level Predictions at Water Technology Farm][aquiferlevel]
 
-[welcome]: https://github.com/ngthanhlt/Analytics-Projects/wiki
+[welcome]: https://github.com/ngthanhlt/Analytics-Projects/wiki/Welcome
 
 [aquiferlevel]: https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Science:-Aquifer-Level-Predictions-at-Water-Technology-Farm
 
