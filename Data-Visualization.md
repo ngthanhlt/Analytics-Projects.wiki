@@ -2,11 +2,13 @@
 
 **Project:** [Click here to view project.](https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9)
 
-<a href="https://app.powerbi.com/view?r=eyJrIjoiNzE2MGY1MzAtMWI0YS00MGMwLTkyMDYtNDJjMjk2MzczY2I4IiwidCI6IjNjMTc2NTM2LWFmZTYtNDNmNS1iOTY2LTM2ZmVhYmJlM2MxYSIsImMiOjN9" target="_blank">Link Text</a>
-
 **Objectives:**
+1. d
+1. d
 
 **Result:**
+
+**Tools:** 
 
 **Project at a Glance:**
 
