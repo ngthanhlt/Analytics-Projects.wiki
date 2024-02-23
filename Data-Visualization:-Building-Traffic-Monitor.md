@@ -10,8 +10,8 @@
 * To inform shareholders of the center's performance and its growth over time.
 
 **Result:**
-* The report provides live updates to the center's utilization and capacity, ensuring safety monitoring and optimal customer service.
-* Shareholders are happy with the center's growth and service to the community.
+* The report provides live updates to the center's utilization, ensuring safety monitoring and optimal customer service.
+* Shareholders expressed satisfaction with the center's growth and service to the community.
 * The operations team is well-informed of building traffic trends to better schedule labor and forecast costs of utilities.
 
 **Tools:**
