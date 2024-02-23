@@ -12,6 +12,6 @@ Here is a sneak peak into some of my projects. Rock Chalk!
 
 <img width="750" alt="Building Traffic Monitor - Master" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/c99e551f-fd8f-4dc3-bb75-eed74eacb730">
 
-[Data Science: Aquifer Level Predictions at Water Technology Farm](https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Science:-Aquifer-Level-Predictions-at-Water-Technology-Farm)
+[Data Science: Aquifer Level Predictions](https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Science:-Aquifer-Level-Predictions-at-Water-Technology-Farm)
 
 <img width="750" alt="Aquifer Level Predictions at Water Technology Farm - Poster" src="https://github.com/ngthanhlt/Analytics-Projects/assets/160449587/9570dcad-fc4f-480a-be8f-7ab85eb58277">
