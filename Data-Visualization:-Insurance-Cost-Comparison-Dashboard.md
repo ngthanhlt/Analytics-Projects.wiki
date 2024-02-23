@@ -7,7 +7,7 @@
 **Objectives:**
 * To represent historical insurance data paid by each of LHR's division in a digestible way.
 * To provide a quick tool to compare how much each division spends on insurance.
-* To allow the risk management team to inform higher leadership of insurance changes easily without rebuilding the report every year.
+* To allow the risk management team to inform leadership of insurance changes easily without rebuilding the report every year.
 
 **Result:**
 * The company's higher leadership and division managers are happy with the transparency the dashboard provides.
