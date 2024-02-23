@@ -4,6 +4,8 @@ My data projects range from interactive dashboards to in-depth analyses that mea
 
 I am eager to hear your thoughts, feedback, and ideas. Feel free to send me inquiries and requests at [ngthanh.ttn@gmail.com](mailto:ngthanh.ttn@gmail.com).
 
+***
+
 Here is a sneak peak into some of my projects. Rock Chalk!
 
 [Data Visualization: Insurance Cost Comparison Dashboard](https://github.com/ngthanhlt/Analytics-Projects/wiki/Data-Visualization:-Insurance-Cost-Comparison-Dashboard)
