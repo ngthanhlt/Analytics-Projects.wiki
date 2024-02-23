@@ -1,4 +1,4 @@
-I am Thanh Tan Nguyen. I have a fascination for data. Spreadsheets and numbers excite me. They deliver stories in a raw and dynamic form, inviting me to uncover and understand.
+My name is Thanh Tan Nguyen. I have a fascination for data. Spreadsheets and numbers excite me. They deliver stories in a raw and dynamic form, inviting me to uncover and understand.
 
 My data projects range from interactive dashboards to in-depth analyses that meaningfully inform decisions. Navigate the table of contents to view my projects.
 
