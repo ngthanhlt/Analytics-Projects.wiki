@@ -1,6 +1,6 @@
 **Project Title:** Aquifer Level Predictions at Water Technology Farm
 
-**Project:** [Click here to view.](https://drive.google.com/file/d/1cP5DA0iJoddZpibDyDrV2W2_XcCWpTk3/view?usp=drive_link)
+**Project:** [Click here to view.](https://drive.google.com/file/d/1csNHkzVSDSdwDvz7ysvRrFeBYAioKkxx/view?usp=sharing)
 
 **Description:** Underground water is vital to the irrigation of crops and plants, especially in the agricultural lands of Kansas. Many farms have sensors to detect water levels in aquifers to inform their agricultural practices. The School of Business and the Kansas Data Science Consortium jointly hosted the [inaugural Data Science Competition](https://data.ku.edu/ais-kdsc-competition-2023) at the University of Kansas, tasking participants to come up with detailed analyses and forecasts of the state's aquifer levels.
 
